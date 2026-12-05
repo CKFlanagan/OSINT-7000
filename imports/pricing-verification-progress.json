@@ -1,12 +1,41 @@
 {
   "baselineOriginalUnverified": 1766,
-  "asOf": "2026-11-23",
+  "asOf": "2026-12-05",
   "totalListings": 1850,
-  "unknownPricing": 1739,
-  "pricingVerifiedWithEvidence": 28,
+  "unknownPricing": 1734,
+  "pricingVerifiedWithEvidence": 32,
   "documentedOtherOutcomes": 0,
-  "completedDocumented": 28,
+  "completedDocumented": 32,
   "notifiedMilestones": [],
   "nextMilestone": 500,
-  "methodology": "Count individual records with reviewStatus pricing-verified, non-unknown pricing, evidence URL and verification date; separately count documented unavailable/unconfirmable/discontinued records with evidence and date. Original baseline membership is not explicitly tagged; these counts describe the current repository and cannot yet guarantee all counted entries belong to the original 1,766. Notify milestones only when original-baseline membership can be confirmed and thresholds crossed; preserve notifiedMilestones."
+  "methodology": "Original baseline is the set of IDs with pricing unknown in the four import files at baselineCommit; all 1766 match current IDs in their respective files. Count only individual records with non-unknown pricing, pricing-verified reviewStatus, evidence URL, date, method and notes; separately count documented unavailable/unconfirmable/discontinued outcomes. Preserve notifiedMilestones.",
+  "baselineCommit": "9fd8061f725e2eea426c1d15f6b4d63ed38e183f",
+  "baselineMembershipConfirmed": true,
+  "baselineByFile": [
+    {
+      "path": "imports/tools-1.json",
+      "baseline": 391,
+      "matched": 391,
+      "completed": 13
+    },
+    {
+      "path": "imports/tools-2.json",
+      "baseline": 475,
+      "matched": 475,
+      "completed": 5
+    },
+    {
+      "path": "imports/tools-3.json",
+      "baseline": 475,
+      "matched": 475,
+      "completed": 9
+    },
+    {
+      "path": "imports/tools-4.json",
+      "baseline": 425,
+      "matched": 425,
+      "completed": 5
+    }
+  ],
+  "remainingOriginal": 1734
 }
