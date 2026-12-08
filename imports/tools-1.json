@@ -416,17 +416,21 @@
     "categories": [
       "Research Utilities & Analysis"
     ],
-    "pricing": "unknown",
+    "pricing": "free",
     "sourceRepository": "NezrKaan/osint-toolkit",
     "sourceLicense": "MIT",
     "sourceCategory": "Procurement and Public Spending",
-    "reviewStatus": "needs-review",
+    "reviewStatus": "pricing-verified",
     "independentLinkVerified": false,
     "imported": "2026-11-13",
     "summary": "Research listing in Procurement and Public Spending; check the provider's current features, availability, and costs.",
     "originalSources": [
       "NezrKaan/osint-toolkit"
-    ]
+    ],
+    "pricingVerificationSource": "https://ug.opentender.eu/about/about-opentender",
+    "pricingVerifiedAt": "2026-12-08",
+    "pricingVerificationMethod": "Official Opentender platform description",
+    "pricingNote": "The official platform description identifies opentender.eu as a public open procurement platform and explicitly describes provision of procurement information free of charge. Classification covers public procurement information access, not external services."
   },
   {
     "id": "source-googlecomearthversions",
