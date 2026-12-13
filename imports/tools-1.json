@@ -2162,17 +2162,21 @@
     "categories": [
       "Geospatial & Mapping"
     ],
-    "pricing": "unknown",
+    "pricing": "free",
     "sourceRepository": "NezrKaan/osint-toolkit",
     "sourceLicense": "MIT",
     "sourceCategory": "Environmental and Bioacoustic Sound Identification",
-    "reviewStatus": "needs-review",
+    "reviewStatus": "pricing-verified",
     "independentLinkVerified": false,
     "imported": "2026-11-13",
     "summary": "Research listing in Environmental and Bioacoustic Sound Identification; check the provider's current features, availability, and costs.",
     "originalSources": [
       "NezrKaan/osint-toolkit"
-    ]
+    ],
+    "pricingVerificationSource": "https://help.inaturalist.org/en/support/solutions/articles/151000189329",
+    "pricingVerifiedAt": "2026-12-13",
+    "pricingVerificationMethod": "Official provider pricing FAQ",
+    "pricingNote": "Provider confirms free apps and platform without subscriptions or paywalls. Optional donations and merchandise are separate; a refundable US$1 adult verification charge applies to parent-created under-13 accounts."
   },
   {
     "id": "source-journaliststudiogooglecompinpoint",
