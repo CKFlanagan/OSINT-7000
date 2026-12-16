@@ -743,17 +743,21 @@
     "categories": [
       "Geospatial & Mapping"
     ],
-    "pricing": "unknown",
+    "pricing": "free",
     "sourceRepository": "NezrKaan/osint-toolkit",
     "sourceLicense": "MIT",
     "sourceCategory": "Maritime Intelligence",
-    "reviewStatus": "needs-review",
+    "reviewStatus": "pricing-verified",
     "independentLinkVerified": false,
     "imported": "2026-11-13",
     "summary": "Research listing in Maritime Intelligence; check the provider's current features, availability, and costs.",
     "originalSources": [
       "NezrKaan/osint-toolkit"
-    ]
+    ],
+    "pricingVerificationSource": "https://support.skylight.global/en_US/access-to-skylight",
+    "pricingVerifiedAt": "2026-12-16",
+    "pricingVerificationMethod": "Official provider access documentation",
+    "pricingNote": "Provider states platform is supplied without charge to eligible agencies and partners; access is restricted by organizational eligibility. Public demonstration is limited, not operational access."
   },
   {
     "id": "source-zinccsebuffaloeduubmdfldeepometer",
@@ -806,17 +810,21 @@
     "categories": [
       "Research Utilities & Analysis"
     ],
-    "pricing": "unknown",
+    "pricing": "free",
     "sourceRepository": "NezrKaan/osint-toolkit",
     "sourceLicense": "MIT",
     "sourceCategory": "Annotation and Batch Processing",
-    "reviewStatus": "needs-review",
+    "reviewStatus": "pricing-verified",
     "independentLinkVerified": false,
     "imported": "2026-11-13",
     "summary": "Research listing in Annotation and Batch Processing; check the provider's current features, availability, and costs.",
     "originalSources": [
       "NezrKaan/osint-toolkit"
-    ]
+    ],
+    "pricingVerificationSource": "https://dobes.mpi.nl/posters/print/tech-elan-print.pdf",
+    "pricingVerifiedAt": "2026-12-16",
+    "pricingVerificationMethod": "Developer publication and current version 7.2 manual (https://www.mpi.nl/tools/elan/docs/manual/Pref_Title.html)",
+    "pricingNote": "Developer identifies ELAN as free and open-source desktop software; current manual confirms ongoing distribution. Classification covers ELAN itself."
   },
   {
     "id": "source-opensupplyhuborg",
