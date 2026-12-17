@@ -835,17 +835,21 @@
     "categories": [
       "Research Utilities & Analysis"
     ],
-    "pricing": "unknown",
+    "pricing": "freemium",
     "sourceRepository": "NezrKaan/osint-toolkit",
     "sourceLicense": "MIT",
     "sourceCategory": "Trade and Supply Chains",
-    "reviewStatus": "needs-review",
+    "reviewStatus": "pricing-verified",
     "independentLinkVerified": false,
     "imported": "2026-11-13",
     "summary": "Research listing in Trade and Supply Chains; check the provider's current features, availability, and costs.",
     "originalSources": [
       "NezrKaan/osint-toolkit"
-    ]
+    ],
+    "pricingNote": "Free account supports searching, contributing and downloading up to 5,000 production locations annually. Paid API starts at USD 225/month; custom exports and other premium solutions may cost extra.",
+    "pricingVerificationSource": "https://info.opensupplyhub.org/pricing",
+    "pricingVerifiedAt": "2026-12-17",
+    "pricingVerificationMethod": "Official provider pricing page and FAQ (https://info.opensupplyhub.org/faqs)"
   },
   {
     "id": "source-tedeuropaeuen",
