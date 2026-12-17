@@ -1,11 +1,11 @@
 {
   "baselineOriginalUnverified": 1766,
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-17",
   "totalListings": 1850,
-  "unknownPricing": 1730,
-  "pricingVerifiedWithEvidence": 36,
+  "unknownPricing": 1729,
+  "pricingVerifiedWithEvidence": 37,
   "documentedOtherOutcomes": 0,
-  "completedDocumented": 36,
+  "completedDocumented": 37,
   "notifiedMilestones": [],
   "nextMilestone": 500,
   "methodology": "Original baseline is the set of IDs with pricing unknown in the four import files at baselineCommit; all 1766 match current IDs in their respective files. Count only individual records with non-unknown pricing, pricing-verified reviewStatus, evidence URL, date, method and notes; separately count documented unavailable/unconfirmable/discontinued outcomes. Preserve notifiedMilestones.",
@@ -16,7 +16,7 @@
       "path": "imports/tools-1.json",
       "baseline": 391,
       "matched": 391,
-      "completed": 17
+      "completed": 18
     },
     {
       "path": "imports/tools-2.json",
@@ -37,5 +37,5 @@
       "completed": 5
     }
   ],
-  "remainingOriginal": 1730
+  "remainingOriginal": 1729
 }
